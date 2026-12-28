@@ -4,6 +4,7 @@ Generated automatically after the SGX close on each trading day (Tasks 1-7). Gen
 
 | Date | Report | PDF | How it was produced |
 |---|---|---|---|
+| 2026-12-28 | [docx](2026-12-28/T7_Daily_Signal_Report_2026-12-28.docx) | [pdf](2026-12-28/T7_Daily_Signal_Report_2026-12-28.pdf) | [md](2026-12-28/T7_reviewer_notes_2026-12-28.md) |
 | 2026-12-24 | [docx](2026-12-24/T7_Daily_Signal_Report_2026-12-24.docx) | [pdf](2026-12-24/T7_Daily_Signal_Report_2026-12-24.pdf) | [md](2026-12-24/T7_reviewer_notes_2026-12-24.md) |
 | 2026-12-21 | [docx](2026-12-21/T7_Daily_Signal_Report_2026-12-21.docx) | [pdf](2026-12-21/T7_Daily_Signal_Report_2026-12-21.pdf) | [md](2026-12-21/T7_reviewer_notes_2026-12-21.md) |
 | 2026-12-16 | [docx](2026-12-16/T7_Daily_Signal_Report_2026-12-16.docx) | [pdf](2026-12-16/T7_Daily_Signal_Report_2026-12-16.pdf) | [md](2026-12-16/T7_reviewer_notes_2026-12-16.md) |
